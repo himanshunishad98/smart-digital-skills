@@ -32,22 +32,22 @@ const SITE_CONFIG = {
   REGISTRATION_FEES: "\u20b94499",
 
   COURSE_PRICES: {
-    'communication-confidence-lab':       '\u20b97,999',
+    'communication-confidence-lab':       '\u20b917,999',
     'multilingual-communication-mastery': '\u20b918,999',
-    'critical-thinking-problem-solving':  '\u20b98,999',
+    'critical-thinking-problem-solving':  '\u20b918,999',
     'computational-thinking-coding-logic': '\u20b920,999',
-    'emotional-intelligence-empathy':     '\u20b99,999',
-    'parakh-presentation-skills':         '\u20b99,999',
-    'public-speaking-olympiad-prep':      '\u20b925,000',
-    'ai-literacy-prompt-engineering':     '\u20b920,000',
-    'design-thinking-problem-solving':    '\u20b925,000',
-    'digital-literacy-online-presence':   '\u20b914,999',
-    'digital-content-citizenship':        '\u20b99,000',
-    'financial-literacy-payments':        '\u20b911,999',
+    'emotional-intelligence-empathy':     '\u20b919,999',
+    'parakh-presentation-skills':         '\u20b919,999',
+    'public-speaking-olympiad-prep':      '\u20b935,000',
+    'ai-literacy-prompt-engineering':     '\u20b930,000',
+    'design-thinking-problem-solving':    '\u20b935,000',
+    'digital-literacy-online-presence':   '\u20b924,999',
+    'digital-content-citizenship':        '\u20b919,000',
+    'financial-literacy-payments':        '\u20b921,999',
     'financial-literacy-wealth-creation': '\u20b919,000',
-    'ipr-patent-basics':                  '\u20b98,999',
-    'retail-customer-service':            '\u20b99,999',
-    'tourism-hospitality-communication':  '\u20b911,999'
+    'ipr-patent-basics':                  '\u20b918,999',
+    'retail-customer-service':            '\u20b919,999',
+    'tourism-hospitality-communication':  '\u20b921,999'
   },
 
   // Social Media

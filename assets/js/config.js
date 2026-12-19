@@ -27,15 +27,15 @@ const SITE_CONFIG = {
   WEBSITE: "https://skillnest.co.in",
 
   // Pricing
-  CURRENT_PRICE: "\u20b915499",
-  ORIGINAL_PRICE: "\u20b925499",
-  REGISTRATION_FEES: "\u20b91499",
+  CURRENT_PRICE: "\u20b925499",
+  ORIGINAL_PRICE: "\u20b935499",
+  REGISTRATION_FEES: "\u20b94499",
 
   COURSE_PRICES: {
     'communication-confidence-lab':       '\u20b97,999',
-    'multilingual-communication-mastery': '\u20b98,999',
+    'multilingual-communication-mastery': '\u20b918,999',
     'critical-thinking-problem-solving':  '\u20b98,999',
-    'computational-thinking-coding-logic': '\u20b910,999',
+    'computational-thinking-coding-logic': '\u20b920,999',
     'emotional-intelligence-empathy':     '\u20b99,999',
     'parakh-presentation-skills':         '\u20b99,999',
     'public-speaking-olympiad-prep':      '\u20b925,000',
@@ -44,7 +44,7 @@ const SITE_CONFIG = {
     'digital-literacy-online-presence':   '\u20b914,999',
     'digital-content-citizenship':        '\u20b99,000',
     'financial-literacy-payments':        '\u20b911,999',
-    'financial-literacy-wealth-creation': '\u20b99,000',
+    'financial-literacy-wealth-creation': '\u20b919,000',
     'ipr-patent-basics':                  '\u20b98,999',
     'retail-customer-service':            '\u20b99,999',
     'tourism-hospitality-communication':  '\u20b911,999'
